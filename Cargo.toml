@@ -30,7 +30,7 @@ toml_edit = "0.25.17"
 [target.'cfg(windows)'.dependencies]
 # pure-Rust anti-aliased 2D rasteriser (BSD-3-Clause): no GDI+/Direct2D/D3D DLLs needed
 tiny-skia = { version = "0.12", default-features = false, features = ["std", "simd"] }
-windows-sys = { version = "0.61", features = [
+windows-sys = { version = "0.101", features = [
     "Win32_Foundation", "Win32_Graphics_Gdi", "Win32_Graphics_Dwm",
     "Win32_UI_WindowsAndMessaging", "Win32_UI_HiDpi", "Win32_UI_Input_KeyboardAndMouse", "Win32_UI_Controls",
     "Win32_System_LibraryLoader", "Win32_System_Diagnostics_ToolHelp", "Win32_System_Threading",
